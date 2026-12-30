@@ -1,0 +1,63 @@
+create DATABASE CollegeDB; 
+CREATE TABLE Students (studentid integer primary key,studentname varchar(50),department varchar(30),age integer,marks integer,city varchar(30),fees decimal(10,2));
+insert into students values(101, 'Arun', 'Computer Science', 20, 85, 'Chennai', 25000);
+insert into students values (102, 'Priya', 'Commerce', 21, 72, 'Salem', 20000);   
+insert into students values (103, 'Kumar', 'Computer Science', 19, 45, 'Namakkal', 25000);
+insert into students values(104, 'Divya', 'Information Technology', 20, 92, 'Chennai', 28000);
+insert into students values (105, 'Rahul', 'Commerce', 22, 35, 'Madurai', 20000);
+insert into students values (106, 'Meena', 'Information Technology', 21, 68, 'Salem', 28000);
+insert into students values (107, 'Vijay', 'Computer Science', 20, 78, 'Namakkal', 25000);
+insert into students values (108, 'Anitha', 'Commerce', 19, 88, 'Chennai', 20000);
+
+
+create table employees(empid integer,empname varchar(100),department varchar(100),salary integer,city varchar(100));
+create table courses (courseid integer,coursename varchar(100),duration integer,coursefees decimal(10,2));
+
+
+insert into students values(111, 'Anu', 'pure Science', 20, 55, 'palani', 25000);
+insert into students values (112, 'dhina', 'Commerce', 21, 92, 'Salem', 20000);   
+insert into students values (113, 'Kumar', 'Computer Science', 19, 99, 'Namakkal', 25000);
+insert into students values(114, 'sofia', 'Information Technology', 20, 76, 'Chennai', 28000);
+insert into students values (115, 'Rahul kumar', 'Commerce', 22, 35, 'theni', 20000);
+insert into students values (116, 'saveetha', 'AI', 21, 78, 'Salem', 28000);
+insert into students values (117, 'Vithra', 'Computer Science', 20, 78, 'salam', 25000);
+insert into students values (118, 'vasu', 'Commerce', 19, 90, 'Chennai', 20000);
+insert into students values (119, 'arun', 'Computer science', 20, 85, 'Chennai', 25000);
+insert into employees values(1001,"azar", 'IT',10000,'hyd');
+insert into employees values(1002,"anbu", 'hr',20000, 'krr');
+insert into employees values(1003,"babu", 'sales',30000,'hyd');
+select*from employees;
+
+
+insert into students values (120, 'atchaya', 'data analysis', 21, 99, 'namkkal', 30000);
+insert into students values(111, 'Anu', 'pure Science', 20, 55, 'palani', 25000);
+insert into students values (112, 'dhina', 'Commerce', 21, 92, 'Salem', 20000);   
+insert into students values (113, 'Kumar', 'Computer Science', 19, 99, 'Namakkal', 25000);
+insert into students values(114, 'sofia', 'Information Technology', 20, 76, 'Chennai', 28000);
+insert into students values (115, 'Rahul kumar', 'Commerce', 22, 35, 'theni', 20000);
+insert into students values (116, 'saveetha', 'AI', 21, 78, 'Salem', 28000);
+insert into students values (117, 'Vithra', 'Computer Science', 20, 78, 'salam', 25000);
+insert into students values (118, 'vasu', 'Commerce', 19, 90, 'Chennai', 20000);
+insert into students values (119, 'arun', 'Computer science', 20, 85, 'Chennai', 25000);
+insert into employees values(1001,"azar", 'IT',10000,'hyd');
+insert into employees values(1002,"anbu", 'hr',20000, 'krr');
+insert into employees values(1003,"babu", 'sales',30000,'hyd');
+select*from employees;
+insert into students values (120, 'atchaya', 'data analysis', 21, 99, 'namkkal', 30000);
+
+select*from students where city='chennai' or 'salem';
+select*from students where department='commerce' or 'computer science';
+select*from students where marks<40 or marks>40;
+select*from students where age<20 or marks>90;
+select*from students where city='namakkal' or 'madurai';
+select*from students where fees=20000 or fees=28000;
+select*from students where department ='IT' or'hr';
+select*from students where marks<50 or city='chennai';
+select*from students where age<20 or city='salem';
+select*from students where city='madurai' or marks<40;
+
+
+select*from students where not city='chennai';
+select*from students where not department='commerce';
+select*from students where not marks <=80;
+select*from students where not city='salem';
